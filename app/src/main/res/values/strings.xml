@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">Finolex Distributor</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+    <string name="main_url">https://finolex.onspotsolutions.com/api/</string>
+    <string name="login_url_distributor">retailer_distributor/v1/dis_sign_in?code=</string>
+    <string name="login_url_direct_customer">retailer_distributor/v1/direct_sale_rec</string>
+    <string name="logout_url">mobile/v1_audit/sign_out?auth_token=</string>
+    <string name="dn_pl_data">retailer_distributor/v1/tp_dn_data</string>
+    <string name="distributor_rec">retailer_distributor/v1/distributor_rec</string>
+    <string name="fg_mono_url">v1/fg_mono_mapping?</string>
+    <string name="master_scan_summary">v1/scan_code_fg_inward</string>
+    <string name="verify_master">retailer_distributor/v1/verify_qrcode</string>
+    <string name="mono_master_url">v1/mono_master_mapping?</string>
+    <string name="invoice_date">v1/invoice_date?auth_token=</string>
+    <string name="customer_url">v1/castomer_find?auth_token=</string>
+    <string name="fg_code_url">v1/location_list?auth_token=</string>
+    <string name="mono_code_url">v1/get_unmapped_mono?auth_token=</string>
+    <string name="master_code_url">v1/get_unmapped_master?auth_token=</string>
+    <string name="mapped_mono_url">v1/get_mapped_mono?auth_token=</string>
+    <string name="mapped_codes_url">v1/mapped_codes?auth_token=</string>
+    <string name="check_txn">v1/check_txn_codes</string>
+    <string name="data_txn">v1/data_txn_codes</string>
+    <string name="update_txn">v1/update_txn_codes</string>
+    <string name="remove_scan_code">v1/remove_scan_codes</string>
+    <string name="remove_txn_code">v1/remove_master_inward?auth_token=</string>
+    <string name="inspect_data">v1/inspact_data?auth_token=</string>
+    <string name="warranty_activate">retailer_distributor/v1/warranty_activate</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_history">History</string>
+    <string name="menu_offline">Saved Data</string>
+    <string name="menu_submitted">Submitted Data</string>
+    <string name="menu_inv">Inventory</string>
+    <string name="menu_logout">Logout</string>
+
+    <string-array name="spinner_sku">
+    <item>Select SKU</item>
+    <item>SKU 1</item>
+    <item>SKU 2</item>
+    <item>SKU 3</item>
+    <item>SKU 4</item>
+</string-array>
+
+    <string-array name="spinner_depot">
+        <item>Select Deport</item>
+        <item>DEPOT 1</item>
+        <item>DEPOT 2</item>
+        <item>DEPOT 3</item>
+        <item>DEPOT 4</item>
+    </string-array>
+
+    <string-array name="spinner_recipient">
+        <item>Select Recipient Type</item>
+        <item>distributor</item>
+        <item>depot</item>
+    </string-array>
+
+    <string-array name="spinner_recipient_new">
+        <item>Select Recipient Type</item>
+        <item>distributor</item>
+    </string-array>
+
+    <string-array name="spinner_receive">
+        <item>Select Receive Type</item>
+        <item>MasterCarton</item>
+        <item>IndividualProduct</item>
+    </string-array>
+
+    <string-array name="spinner_distributor">
+        <item>Select Distributor</item>
+        <item>Distributor 1</item>
+        <item>Distributor 2</item>
+        <item>Distributor 3</item>
+        <item>Distributor 4</item>
+    </string-array>
+
+    <string-array name="spinner_packing_ratio">
+        <item>Select Packing Ratio</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+    </string-array>
+
+    <string-array name="spinner_years">
+        <item>Select Extended Warranty Years</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+    </string-array>
+
+    <string-array name="spinner_months">
+        <item>Select Years</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+    </string-array>
+
+    <string-array name="spinner_from">
+        <item>Select From Location</item>
+        <item>Location 1</item>
+        <item>Location 2</item>
+        <item>Location 3</item>
+        <item>Location 4</item>
+    </string-array>
+
+    <string-array name="spinner_to">
+        <item>Select To Location</item>
+        <item>Location 5</item>
+        <item>Location 6</item>
+        <item>Location 7</item>
+        <item>Location 8</item>
+    </string-array>
+</resources>

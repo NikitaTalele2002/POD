@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:id="@+id/llRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="2dp"
+    android:weightSum="1"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvSl"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_margin="0.5dp"
+        android:layout_weight="0.2"
+        android:gravity="center"
+        android:padding="10dp"
+        android:text=""
+        android:textColor="@color/black"
+        android:textSize="12sp" />
+
+    <!--<View
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.001"
+        android:background="@color/white">
+    </View>-->
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvTxnId"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.3"
+        android:gravity="center"
+        android:padding="10dp"
+        android:text=""
+        android:textColor="@color/black"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_margin="0.5dp"
+        android:layout_weight="0.3"
+        android:gravity="center"
+        android:padding="10dp"
+        android:text=""
+        android:textStyle="bold"
+        android:textColor="@color/orange"
+        android:textSize="12sp"/>
+
+    <LinearLayout
+        android:id="@+id/llRemark"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_margin="0.5dp"
+        android:layout_weight="0.2"
+        android:gravity="center"
+        android:visibility="gone"
+        android:padding="4dp">
+
+        <TextView
+            android:id="@+id/tvProceed"
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:background="@drawable/rounded_halonix_background_image"
+            android:gravity="center"
+            android:text="Proceed"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:textSize="11sp" />
+
+    </LinearLayout>
+
+    <!--<TextView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_margin="0.5dp"
+        android:layout_weight="0.2"
+        android:background="#33eb7b1b"
+        android:gravity="center"
+        android:padding="10dp"
+        android:text=""
+        android:textColor="@color/black"
+        android:textSize="12sp"/>-->
+
+
+</LinearLayout>

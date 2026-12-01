@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@+id/frame_scan"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center_horizontal"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/toolbar" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvMonoFG"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:background="@color/zxing_transparent"
+        android:gravity="center"
+        android:padding="5dp"
+        android:visibility="gone"
+        android:text="Scan Code"
+        android:layout_below="@+id/toolbar"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="15sp" />
+    <RelativeLayout
+        android:id="@+id/relCamera"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/tvMonoFG"
+        android:visibility="visible">
+
+
+        <androidx.camera.view.PreviewView
+            android:id="@+id/previewView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+
+        <RelativeLayout
+            android:id="@+id/rel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="15dp"
+            android:background="@color/Transparent"
+            android:gravity="center">
+
+            <androidx.appcompat.widget.AppCompatImageButton
+                android:id="@+id/switch_flashlight"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_centerVertical="true"
+                android:background="@color/Transparent"
+                android:tint="@color/colorPrimary"
+                app:srcCompat="@drawable/ic_flash_off" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_stop_scanning"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:layout_toRightOf="@+id/switch_flashlight"
+                android:background="@drawable/rounded_halonix_background_image"
+                android:padding="10dp"
+                android:text="Stop Scanning"
+                android:textColor="@color/white"
+                tools:layout_editor_absoluteX="8dp"
+                tools:layout_editor_absoluteY="0dp" />
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+</RelativeLayout>

@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:id="@+id/llFGCode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/border"
+        android:weightSum="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:id="@+id/llScan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="5dp"
+            android:weightSum="1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+
+            <TextView
+                android:id="@+id/tvComponent"
+                android:layout_width="0dp"
+                android:layout_height="35dp"
+                android:layout_weight="0.75"
+                android:background="@drawable/white_edit_text_bg"
+                android:padding="10dp"
+                android:textSize="12sp"
+                android:gravity="center"
+                android:text="Scan Old Component Code" />
+
+            <Button
+                android:id="@+id/btnScanComp"
+                android:layout_width="0dp"
+                android:layout_height="35dp"
+                android:layout_gravity="center"
+                android:layout_marginStart="5dp"
+                android:layout_weight="0.25"
+                android:background="@drawable/btn_scan"
+                android:gravity="center"
+                android:text="Scan"
+                android:textColor="@color/white"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:layout_weight="0.25"
+                android:text="Seriel No"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                />
+
+
+            <EditText
+                android:id="@+id/etSN"
+                android:layout_width="0dp"
+                android:layout_height="35dp"
+                android:layout_weight="0.75"
+                android:background="@drawable/border"
+                android:padding="10dp"
+                android:text="Enter Seriel No"
+                android:textColor="@color/black"
+                android:layout_marginTop="5dp"
+                android:textSize="12sp"
+                android:inputType="number" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:layout_weight="0.25"
+                android:text="Mfg Date"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                />
+
+
+            <EditText
+                android:id="@+id/etMD"
+                android:layout_width="0dp"
+                android:layout_height="35dp"
+                android:layout_weight="0.75"
+                android:background="@drawable/border"
+                android:padding="10dp"
+                android:text="Select Mfg Date"
+                android:textColor="@color/black"
+                android:layout_marginTop="5dp"
+                android:textSize="12sp"
+                android:inputType="number" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:layout_weight="0.25"
+                android:text="Exp Date"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                />
+
+
+            <EditText
+                android:id="@+id/etED"
+                android:layout_width="0dp"
+                android:layout_height="35dp"
+                android:layout_weight="0.75"
+                android:background="@drawable/border"
+                android:padding="10dp"
+                android:text="Select Exp Date"
+                android:textColor="@color/black"
+                android:layout_marginTop="5dp"
+                android:textSize="12sp"
+                android:inputType="number" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:layout_weight="0.25"
+                android:text="Voltage"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                />
+
+
+            <EditText
+                android:id="@+id/etV"
+                android:layout_width="0dp"
+                android:layout_height="35dp"
+                android:layout_weight="0.75"
+                android:background="@drawable/border"
+                android:padding="10dp"
+                android:text="Enter Voltage"
+                android:textColor="@color/black"
+                android:layout_marginTop="5dp"
+                android:textSize="12sp"
+                android:inputType="number" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

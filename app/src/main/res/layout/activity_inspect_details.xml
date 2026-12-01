@@ -1,0 +1,48 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+   android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+    <include layout="@layout/toolbar"
+        android:id="@+id/toolbar"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginHorizontal="40dp"
+        android:layout_below="@+id/toolbar">
+
+        <Button
+            android:id="@+id/btnLoginDist"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_halonix_background_image"
+            android:gravity="center"
+            android:text="Distributor"
+            android:layout_centerInParent="true"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnLoginCustomer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_halonix_background_image"
+            android:gravity="center"
+            android:text="Direct Customer"
+            android:layout_marginTop="30dp"
+            android:layout_below="@+id/btnLoginDist"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            />
+
+
+    </LinearLayout>
+
+
+
+</RelativeLayout>
